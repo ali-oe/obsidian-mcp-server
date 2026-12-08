@@ -1,0 +1,6 @@
+node_modules/
+dist/
+_backup-v1.0.0/
+.mcp-locks/
+.env
+.DS_Store
